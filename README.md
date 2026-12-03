@@ -20,11 +20,13 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
+<img width="1916" height="560" alt="Screenshot 2026-12-03 150853" src="https://github.com/user-attachments/assets/5f65c8b2-3dac-401a-a3ce-1e4fa32b8ecd" />
 
 
 
 ## TestBench Program
 
+<img width="1912" height="985" alt="Screenshot 2026-12-03 150933" src="https://github.com/user-attachments/assets/3386e3e1-d352-4d59-98f3-84c04db2fbda" />
 
 
 
@@ -86,6 +88,7 @@ and successfully implemented using Verilog HDL.
 ## OUTPUT
 
 
+<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/decb13b3-af04-43cc-b759-2bfaf1cf242e" />
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
 7. Viva-Voce Questions
